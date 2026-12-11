@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Colorful Lilies Beauty | Nails, Private Classes and Startup Kits in Luling, Texas</title>
+  <meta name="description" content="Colorful Lilies Beauty in Luling, Texas offers nails by Ana, private nail classes, startup kits and supplies, beauty merchandise, and beginner workshops for young ladies ages 14 to 17. Call 830-445-1327.">
+  <meta name="theme-color" content="#f6d7dc">
+  <meta property="og:title" content="Colorful Lilies Beauty">
+  <meta property="og:description" content="Nails by Ana, private classes, startup kits, and beginner beauty workshops in Luling, Texas.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://colorfulliliesbeauty.com/">
+  <style>
+    :root {
+      --cream: #fdf6f0;
+      --ivory: #fffaf6;
+      --blush: #f6d7dc;
+      --blush-deep: #eeb9c2;
+      --rose: #b76e79;
+      --rose-dark: #7c4350;
+      --gold: #c08a5e;
+      --ink: #4a2e26;
+      --muted: #7d5a52;
+      --line: #ecd3cc;
+      --shadow: 0 18px 45px rgba(124, 67, 80, .14);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--cream);
+      font-family: Montserrat, Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .skip-link {
+      position: absolute;
+      left: -999px;
+      top: 1rem;
+      z-index: 10;
+      padding: .7rem 1rem;
+      background: var(--rose-dark);
+      color: white;
+      border-radius: 999px;
+    }
+    .skip-link:focus { left: 1rem; }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      border-bottom: 1px solid rgba(236, 211, 204, .88);
+      background: rgba(253, 246, 240, .94);
+      backdrop-filter: blur(12px);
+    }
+    .nav {
+      width: min(1120px, calc(100% - 2rem));
+      margin: 0 auto;
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .brand {
+      text-decoration: none;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(1.25rem, 3vw, 1.65rem);
+      font-style: italic;
+      font-weight: 700;
+      color: var(--rose-dark);
+      white-space: nowrap;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      font-size: .92rem;
+      font-weight: 700;
+    }
+    .nav-links a { text-decoration: none; }
+    .nav-links a:hover { color: var(--rose); }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: .8rem 1.35rem;
+      border: 2px solid var(--rose-dark);
+      border-radius: 999px;
+      background: var(--rose-dark);
+      color: white;
+      font-weight: 800;
+      text-decoration: none;
+      box-shadow: 0 10px 24px rgba(124, 67, 80, .20);
+      transition: transform .18s ease, background .18s ease;
+    }
+    .button:hover { transform: translateY(-2px); background: var(--rose); }
+    .button.secondary {
+      background: rgba(255, 255, 255, .72);
+      color: var(--rose-dark);
+      box-shadow: none;
+    }
+    .button.secondary:hover { background: white; }
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: clamp(4.5rem, 10vw, 8rem) 1rem clamp(4rem, 8vw, 6.5rem);
+      background:
+        radial-gradient(circle at 12% 18%, rgba(238, 185, 194, .70), transparent 30rem),
+        radial-gradient(circle at 88% 12%, rgba(192, 138, 94, .28), transparent 24rem),
+        linear-gradient(145deg, #fdf3ec 0%, #fae6e4 55%, #fdf6f0 100%);
+      text-align: center;
+    }
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 330px;
+      height: 330px;
+      border: 1px solid rgba(192, 138, 94, .40);
+      border-radius: 58% 42% 62% 38% / 44% 58% 42% 56%;
+      transform: rotate(24deg);
+      pointer-events: none;
+    }
+    .hero::before { left: -150px; bottom: -170px; }
+    .hero::after { right: -145px; top: -180px; }
+    .hero-inner { position: relative; width: min(880px, 100%); margin: 0 auto; }
+    .eyebrow {
+      margin: 0 0 1rem;
+      color: var(--gold);
+      font-size: .82rem;
+      font-weight: 900;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--rose-dark);
+      line-height: 1.15;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(3rem, 9vw, 6.4rem);
+      font-style: italic;
+      font-weight: 700;
+    }
+    .hero .tagline {
+      width: min(700px, 100%);
+      margin: 1.4rem auto 0;
+      color: var(--muted);
+      font-size: clamp(1.08rem, 2.5vw, 1.35rem);
+    }
+    .divider {
+      width: 150px;
+      height: 1px;
+      margin: 2rem auto;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      position: relative;
+    }
+    .divider::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 9px;
+      height: 9px;
+      background: var(--gold);
+      transform: translate(-50%, -50%) rotate(45deg);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: .85rem;
+    }
+    .hero-note { margin: 1.25rem 0 0; color: var(--muted); font-weight: 700; }
+    .hero-logo {
+      display: block;
+      width: min(760px, 100%);
+      margin: 0 auto 2rem;
+      border-radius: 36px;
+      border: 1px solid rgba(192, 138, 94, .35);
+      box-shadow: 0 24px 60px rgba(124, 67, 80, .22);
+    }
+    section { padding: clamp(4rem, 8vw, 6.5rem) 1rem; }
+    .wrap { width: min(1120px, 100%); margin: 0 auto; }
+    .section-head { width: min(760px, 100%); margin: 0 auto 2.5rem; text-align: center; }
+    .section-head h2 { margin: 0; font-size: clamp(2.25rem, 5vw, 3.6rem); }
+    .section-head p { margin: 1rem 0 0; color: var(--muted); font-size: 1.08rem; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+    }
+    .card {
+      min-height: 285px;
+      padding: 1.7rem;
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      background: var(--ivory);
+      box-shadow: 0 12px 32px rgba(124, 67, 80, .08);
+    }
+    .card .mark {
+      display: grid;
+      place-items: center;
+      width: 48px;
+      height: 48px;
+      margin-bottom: 1.2rem;
+      border-radius: 50%;
+      background: var(--blush);
+      color: var(--rose-dark);
+      font-family: Georgia, serif;
+      font-size: 1.35rem;
+      font-style: italic;
+      font-weight: 700;
+    }
+    .card h3 { margin: 0 0 .7rem; font-size: 1.45rem; }
+    .card p { margin: 0; color: var(--muted); }
+    .split {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: clamp(2rem, 6vw, 5rem);
+      align-items: center;
+    }
+    .panel {
+      padding: clamp(1.8rem, 5vw, 3.2rem);
+      border: 1px solid var(--line);
+      border-radius: 36px;
+      background: linear-gradient(150deg, #fffaf6, #fae6e4);
+      box-shadow: var(--shadow);
+    }
+    .panel h2 { margin: 0; font-size: clamp(2.2rem, 5vw, 3.5rem); }
+    .panel p { color: var(--muted); font-size: 1.06rem; }
+    .check-list {
+      display: grid;
+      gap: .8rem;
+      margin: 1.6rem 0 2rem;
+      padding: 0;
+      list-style: none;
+      font-weight: 700;
+    }
+    .check-list li { display: flex; gap: .75rem; align-items: flex-start; }
+    .check-list li::before {
+      content: "✓";
+      display: grid;
+      flex: 0 0 26px;
+      place-items: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--rose-dark);
+      color: white;
+      font-size: .82rem;
+      line-height: 1;
+    }
+    .quote-card {
+      padding: clamp(2rem, 6vw, 4rem);
+      border-radius: 42% 58% 46% 54% / 12% 14% 86% 88%;
+      background: var(--rose-dark);
+      color: #fff7f3;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .quote-card .small { color: #f2cbd5; font-weight: 900; letter-spacing: .16em; text-transform: uppercase; font-size: .78rem; }
+    .quote-card blockquote {
+      margin: 1rem 0;
+      font-family: Georgia, serif;
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      font-style: italic;
+      line-height: 1.2;
+    }
+    .quote-card p { margin: 0; color: #f7dfe5; }
+    .academy { background: #fbf0ec; }
+    .topics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .topic {
+      padding: 1.35rem;
+      border-radius: 22px;
+      background: white;
+      border: 1px solid var(--line);
+      text-align: center;
+      font-weight: 800;
+      color: var(--rose-dark);
+    }
+    .contact {
+      text-align: center;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(238, 185, 194, .60), transparent 32rem),
+        var(--cream);
+    }
+    .contact h2 { margin: 0; font-size: clamp(2.5rem, 6vw, 4.4rem); }
+    .contact p { width: min(680px, 100%); margin: 1rem auto 2rem; color: var(--muted); font-size: 1.1rem; }
+    .phone {
+      display: block;
+      margin: 0 0 1.5rem;
+      color: var(--rose-dark);
+      font-size: clamp(2rem, 7vw, 4rem);
+      font-weight: 900;
+      letter-spacing: .02em;
+      text-decoration: none;
+    }
+    footer {
+      padding: 2.2rem 1rem;
+      background: var(--rose-dark);
+      color: #f7dfe5;
+      text-align: center;
+    }
+    footer .brand { color: white; }
+    footer p { margin: .6rem 0 0; }
+    footer a { font-weight: 800; }
+    @media (max-width: 900px) {
+      .cards { grid-template-columns: repeat(2, 1fr); }
+      .split { grid-template-columns: 1fr; }
+      .nav-links a:not(.button) { display: none; }
+    }
+    @media (max-width: 580px) {
+      .nav { min-height: 64px; }
+      .brand { font-size: 1.18rem; }
+      .nav .button { min-height: 42px; padding: .55rem .9rem; font-size: .88rem; }
+      .cards, .topics { grid-template-columns: 1fr; }
+      .card { min-height: auto; }
+      .actions .button { width: 100%; }
+      .quote-card { border-radius: 34px; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "Colorful Lilies Beauty",
+    "url": "https://colorfulliliesbeauty.com/",
+    "telephone": "+1-830-445-1327",
+    "areaServed": "Luling, Texas",
+    "sameAs": ["https://facebook.com/61582638105876"],
+    "founder": {"@type": "Person", "name": "Ana Flores"}
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#top">Colorful Lilies Beauty</a>
+      <div class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#classes">Classes</a>
+        <a href="#academy">Academy</a>
+        <a class="button" href="tel:+18304451327">Call Ana</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <img class="hero-logo" src="assets/logo.jpg" alt="Colorful Lilies Beauty rose gold lily logo with nail polish and brush">
+        <p class="eyebrow">Luling, Texas</p>
+        <h1>Colorful Lilies Beauty</h1>
+        <p class="tagline">Nails by Ana, private nail classes, startup kits, and beginner beauty workshops made to help you learn with confidence.</p>
+        <div class="divider" aria-hidden="true"></div>
+        <div class="actions">
+          <a class="button" href="tel:+18304451327">Call 830-445-1327</a>
+          <a class="button secondary" href="https://facebook.com/61582638105876">Visit us on Facebook</a>
+        </div>
+        <p class="hero-note">Private classes for salon teams and new nail techs</p>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">What Ana offers</p>
+          <h2>Beauty care, training, and tools to begin</h2>
+          <p>Start with beautiful nails, learn the craft step by step, or get the supplies you need for your first kit.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="mark" aria-hidden="true">A</div>
+            <h3>Nails by Ana</h3>
+            <p>Personal nail care from Ana Flores, a licensed Texas manicurist serving the Luling area.</p>
+          </article>
+          <article class="card">
+            <div class="mark" aria-hidden="true">C</div>
+            <h3>Private Classes</h3>
+            <p>One-on-one and small-team nail training for salons, new nail techs, and women ready to build a skill.</p>
+          </article>
+          <article class="card">
+            <div class="mark" aria-hidden="true">K</div>
+            <h3>Startup Kits</h3>
+            <p>Beginner kits and supplies that help new nail techs start with the tools they need.</p>
+          </article>
+          <article class="card">
+            <div class="mark" aria-hidden="true">B</div>
+            <h3>Beauty Merchandise</h3>
+            <p>Beauty products and merchandise selected for women who love care, color, and confidence.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="classes">
+      <div class="wrap split">
+        <div class="panel">
+          <p class="eyebrow">Private training</p>
+          <h2>Learn the craft, step by step</h2>
+          <p>Ana teaches in plain steps. Her classes help salon teams grow their skills and help new nail techs start strong.</p>
+          <ul class="check-list">
+            <li>Private nail classes for salon staff</li>
+            <li>Beginner training for new nail techs</li>
+            <li>Nail care, safety, and sanitation basics</li>
+            <li>Startup kit guidance for your first tools</li>
+          </ul>
+          <a class="button" href="tel:+18304451327">Ask about a class</a>
+        </div>
+        <div class="quote-card">
+          <p class="small">Grow with Ana</p>
+          <blockquote>“Build a skill. Build confidence. Build your future.”</blockquote>
+          <p>Call today and tell Ana what you want to learn.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="academy" id="academy">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Colorful Lilies Beauty Academy</p>
+          <h2>Young Beauty Leaders Program</h2>
+          <p>Beginner-friendly workshops for young ladies ages 14 to 17. Each two-hour workshop includes a starter kit and a certificate of completion.</p>
+        </div>
+        <div class="topics" aria-label="Workshop topics">
+          <div class="topic">Health and sanitation</div>
+          <div class="topic">Nail care essentials</div>
+          <div class="topic">Manicure techniques</div>
+          <div class="topic">Polish application</div>
+          <div class="topic">Confidence and respect</div>
+          <div class="topic">Goals and money basics</div>
+        </div>
+        <div class="actions" style="margin-top: 2.2rem;">
+          <a class="button" href="tel:+18304451327">Call about the Academy</a>
+          <a class="button secondary" href="https://facebook.com/61582638105876">Message us on Facebook</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <p class="eyebrow">Start here</p>
+        <h2>Ready to book or learn?</h2>
+        <p>Call Ana to ask about nails, a private class, a startup kit, or the Academy. You can also follow Colorful Lilies Beauty on Facebook for nail tips and updates.</p>
+        <a class="phone" href="tel:+18304451327">830-445-1327</a>
+        <div class="actions">
+          <a class="button" href="tel:+18304451327">Call Ana</a>
+          <a class="button secondary" href="https://facebook.com/61582638105876">Facebook page</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#top">Colorful Lilies Beauty</a>
+    <p>Luling, Texas · <a href="tel:+18304451327">830-445-1327</a></p>
+    <p><a href="https://facebook.com/61582638105876">Follow us on Facebook</a></p>
+  </footer>
+</body>
+</html>
